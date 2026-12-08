@@ -6,8 +6,16 @@
          "identifier":"8diciembre2",
          "name":"Día de la Virgen (2)",
          "animated_sticker_pack":false,
-         "stickers":"17"
+         "stickers":"17",
+         "date": "08/12"     
       },
+      {
+         "identifier":"christmastree",
+         "name":"Arbol de Navidad",
+         "animated_sticker_pack":true,
+         "stickers":"12",
+         "date": "25/12"         
+      },      
       {
          "identifier":"2026bocajuniors5",
          "name":"Boca vs Platense",
@@ -2054,19 +2062,11 @@
          "date": "25/12"         
       },
       {
-         "identifier":"christmastree",
-         "name":"Arbol de Navidad",
-         "animated_sticker_pack":true,
-         "stickers":"12",
-         "date": "25/12"         
-      },
-      {
          "identifier":"verano",
          "name":"Verano (1)",
          "animated_sticker_pack":false,
          "stickers":"16",
-         "date": "21/12"         
-
+         "date": "21/12"
       },
       {
          "identifier":"verano2023",
