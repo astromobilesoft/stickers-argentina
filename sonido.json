@@ -8,6 +8,13 @@
          "animated_sticker_pack":true,
          "sound_sticker_pack":true,         
          "stickers":"5"
+      },
+      {
+         "identifier":"felizcumplesa1",
+         "name":"Feliz Cumpleaños",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"6"
       }
   ]
 }
