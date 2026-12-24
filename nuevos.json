@@ -17,13 +17,6 @@
          "stickers":"5"
       },
       {
-         "identifier":"navidadas2",
-         "name":"Navidad (2)",
-         "animated_sticker_pack":true,
-         "sound_sticker_pack":true,         
-         "stickers":"5"
-      },
-      {
          "identifier":"navidadas1",
          "name":"Navidad",
          "animated_sticker_pack":true,
