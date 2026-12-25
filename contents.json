@@ -3,6 +3,30 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
+         "identifier":"navidadas3",
+         "name":"Navidad (3)",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"8",
+         "date": "25/12"   
+      },
+       {
+         "identifier":"navidadas2",
+         "name":"Navidad (2)",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"5",
+         "date": "25/12"
+      },
+      {
+         "identifier":"navidadas1",
+         "name":"Navidad",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"6",
+         "date": "25/12"
+      },      
+      {
          "identifier":"trofeocampeones2026w1",
          "name":"Trofeo Campeones 2026 (2)",
          "animated_sticker_pack":false,
