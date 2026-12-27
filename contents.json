@@ -3,13 +3,20 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
+         "identifier":"maradonaas1",
+         "name":"Maradona Sonido (1)",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"8"
+      },        
+      {
          "identifier":"reacionesas1",
          "name":"Reacciones (1)",
          "animated_sticker_pack":true,
          "sound_sticker_pack":true,         
          "stickers":"6"
       },
-       {
+      {
          "identifier":"reacionesas2",
          "name":"Reacciones (2)",
          "animated_sticker_pack":true,
