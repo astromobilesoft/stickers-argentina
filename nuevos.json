@@ -15,7 +15,14 @@
          "animated_sticker_pack":true,
          "sound_sticker_pack":true,         
          "stickers":"6"
-      },       
+      }, 
+      {
+         "identifier":"anonuevo27as3",
+         "name":"Año Nuevo 2027 (3)",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"6"
+      }, 
       {
          "identifier":"maradonaas1",
          "name":"Maradona Sonido (1)",
